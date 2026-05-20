@@ -1,0 +1,85 @@
+# ========================
+# Java & Maven
+# ========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+
+# ========================
+# Spring Boot
+# ========================
+# NEVER commit your secrets!
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+src/main/resources/application.yml
+src/main/resources/application-*.yml
+
+# ========================
+# Uploads folder (user PDFs)
+# ========================
+uploads.gitkeep/
+!uploads.gitkeep/.gitkeep
+
+# ========================
+# IDE — IntelliJ IDEA
+# ========================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.idea_modules/
+
+# ========================
+# IDE — VS Code
+# ========================
+.vscode/
+*.code-workspace
+
+# ========================
+# IDE — Eclipse
+# ========================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+spring.log
+
+# ========================
+# Test output
+# ========================
+/test-output/
